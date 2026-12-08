@@ -23,6 +23,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "9.2.2",
+          "date": "2026-12-07T19:43:16Z",
+          "size": 135664793,
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.20-LG-2026-12-07-19-35-04/EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG-patched.ipa",
+          "buildVersion": "922000000",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "9.1.90",
           "date": "2026-11-24T03:29:26Z",
           "size": 137419047,
@@ -65,6 +73,14 @@
       "category": "other",
       "screenshots": [],
       "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-07T19:43:16Z",
+          "size": 125670144,
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/1.0.0-beta.20-LG-2026-12-07-19-35-04/EeveeSpotify-9.2.2-ESR-1.0.0-beta.20-LG.ipa",
+          "buildVersion": "922000000",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "9.1.90",
           "date": "2026-11-24T03:29:26Z",
